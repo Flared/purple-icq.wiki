@@ -1,5 +1,5 @@
 Group Message ( we are not the author):
-```json
+```python
 {
 	'sn': '676370270@chat.agent',
 	'starting': True,
@@ -39,7 +39,7 @@ Group Message ( we are not the author):
 ```
 
 Direct message ( We are not the author):
-```json
+```python
 {
 	"eventData": {
 		"lastMsgId": "6751823558659277203",
