@@ -1,5 +1,5 @@
-Group Message:
-```
+Group Message ( we are not the author):
+```json
 {
 	'sn': '676370270@chat.agent',
 	'starting': True,
@@ -35,5 +35,40 @@ Group Message:
 		'sn': '747806028',
 		'friendly': 'PLUG'
 	}]
+}
+```
+
+Direct message ( We are not the author):
+```json
+{
+	"eventData": {
+		"lastMsgId": "6751823558659277203",
+		"messages": [{
+			"locale": "en_US",
+			"mediaType": "text",
+			"msgId": "6751823558659277203",
+			"outgoing": true,
+			"text": "sfsdf",
+			"time": 1572031425
+		}],
+		"olderMsgId": "6751823532889473048",
+		"patchVersion": "1",
+		"persons": [{
+			"friendly": "Bob Jacky",
+			"sn": "749379359"
+		}],
+		"sn": "749379359",
+		"starting": true,
+		"theirs": {
+			"lastDelivered": "6751823558659277203",
+			"lastRead": "6751823558659277203"
+		},
+		"unreadCnt": 0,
+		"yours": {
+			"lastRead": "6751823558659277203"
+		}
+	},
+	"seqNum": 324320,
+	"type": "histDlgState"
 }
 ```
