@@ -92,6 +92,8 @@
 
 An image alone will look like a regular message with only an URL `https://files.icq.net/get/XXXXXX...`.
 
+The message should then be followed by a galleryNotify event.
+
 If a caption was attached, the message will contains a `parts` field:
 
 <details>
