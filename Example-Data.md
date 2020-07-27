@@ -1,4 +1,9 @@
-Group Message ( we are not the author):
+# histDlgState Events
+
+## Group Message
+
+( we are not the author):
+
 ```python
 {
 	'sn': '676370270@chat.agent',
@@ -38,7 +43,10 @@ Group Message ( we are not the author):
 }
 ```
 
-Direct message ( We are not the author):
+## Direct Message
+
+( We are not the author):
+
 ```python
 {
 	"eventData": {
@@ -70,5 +78,63 @@ Direct message ( We are not the author):
 	},
 	"seqNum": 324320,
 	"type": "histDlgState"
+}
+```
+
+## Images
+
+```json
+{
+  "type": "histDlgState",
+  "eventData": {
+    "sn": "682977506@chat.agent",
+    "lastMsgId": "6854186351176568957",
+    "lastReadMention": "6854185629335312800",
+    "patchVersion": "1",
+    "unreadCnt": 2,
+    "yours": {
+      "lastRead": "6854185629335312800",
+      "lastReadMention": "6854185629335312800"
+    },
+    "mchatState": {
+      "membersVersion": "6853129131701140926",
+      "infoVersion": "6853128482963035260"
+    },
+    "messages": [
+      {
+        "msgId": "6854186351176568957",
+        "time": 1595864619,
+        "locale": "en_US",
+        "text": "https://files.icq.net/get/0jm9G000U0Wx54DysJf9mH5f1ef62a1bc A Cat",
+        "parts": [
+          {
+            "mediaType": "text",
+            "text": "https://files.icq.net/get/0jm9G000U0Wx54DysJf9mH5f1ef62a1bc A Cat",
+            "captionedContent": {
+              "caption": "A Cat",
+              "url": "https://files.icq.net/get/0jm9G000U0Wx54DysJf9mH5f1ef62a1bc"
+            }
+          }
+        ],
+        "mediaType": "text",
+        "chat": {
+          "sender": "755046603",
+          "name": "GroupTest"
+        }
+      }
+    ],
+    "olderMsgId": "6854185728168577736",
+    "persons": [
+      {
+        "sn": "682977506@chat.agent",
+        "friendly": "GroupTest"
+      },
+      {
+        "sn": "755046603",
+        "friendly": "Other test"
+      }
+    ]
+  },
+  "seqNum": 7330
 }
 ```
