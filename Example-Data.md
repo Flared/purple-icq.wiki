@@ -2,8 +2,9 @@
 
 ## Group Message
 
-( we are not the author):
-
+<details>
+<summary>JSON</summary>
+<p>
 ```python
 {
 	'sn': '676370270@chat.agent',
@@ -42,10 +43,14 @@
 	}]
 }
 ```
+</p>
+</details>
 
 ## Direct Message
 
-( We are not the author):
+<details>
+<summary>JSON</summary>
+<p>
 
 ```python
 {
@@ -80,8 +85,14 @@
 	"type": "histDlgState"
 }
 ```
+</p>
+</details>
 
 ## Images
+
+<details>
+<summary>JSON</summary>
+<p>
 
 ```json
 {
@@ -138,3 +149,65 @@
   "seqNum": 7330
 }
 ```
+</p>
+</details>
+
+# galleryNotify
+
+<details>
+<summary>JSON</summary>
+<p>
+
+```json
+{
+  "type": "galleryNotify",
+  "eventData": {
+    "galleryState": {
+      "galleryPatchVersion": "",
+      "itemsCount": {
+        "image": 2
+      },
+      "lastEntryId": {
+        "mid": 6854189599322913805,
+        "seq": 0
+      }
+    },
+    "sn": "682977506@chat.agent",
+    "tail": {
+      "entries": [
+        {
+          "id": {
+            "mid": 6854189599322913805,
+            "seq": 0
+          },
+          "outgoing": false,
+          "sender": "755046603",
+          "time": 1595865376,
+          "type": "image",
+          "url": "https://files.icq.net/get/0jm9G000H0YnAgOn0yY0GZ5f1ef9201bc"
+        },
+        {
+          "caption": "A Cat",
+          "id": {
+            "mid": 6854186351176568957,
+            "seq": 0
+          },
+          "outgoing": false,
+          "sender": "755046603",
+          "time": 1595864619,
+          "type": "image",
+          "url": "https://files.icq.net/get/0jm9G000U0Wx54DysJf9mH5f1ef62a1bc"
+        }
+      ],
+      "olderEntryId": {
+        "mid": 6854186351176568957,
+        "seq": 0
+      }
+    }
+  },
+  "seqNum": 7545
+}
+```
+
+</p>
+</details>
