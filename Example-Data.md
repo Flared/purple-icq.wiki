@@ -3,6 +3,7 @@
 <details>
 <summary>JSON</summary>
 <p>
+
 ```json
 {
   "type": "buddylist",
@@ -139,7 +140,9 @@
   "seqNum": 12215
 }
 ```
+
 </p>
+</details>
 
 # histDlgState Events
 
