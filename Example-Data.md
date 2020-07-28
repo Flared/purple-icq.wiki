@@ -1,3 +1,146 @@
+# buddylist Events
+
+<details>
+<summary>JSON</summary>
+<p>
+```json
+{
+  "type": "buddylist",
+  "eventData": {
+    "groups": [
+      {
+        "name": "Conferences",
+        "id": 1,
+        "buddies": [
+          {
+            "aimId": "111111111@chat.agent",
+            "displayId": "111111111@chat.agent",
+            "friendly": "Test",
+            "state": "online",
+            "userType": "chat",
+            "chatType": "channel"
+          },
+          {
+            "aimId": "111111111@chat.agent",
+            "displayId": "111111111@chat.agent",
+            "friendly": "test",
+            "state": "online",
+            "userType": "chat",
+            "chatType": "channel"
+          },
+          {
+            "aimId": "111111111@chat.agent",
+            "displayId": "111111111@chat.agent",
+            "friendly": "foobar",
+            "state": "online",
+            "userType": "chat",
+            "chatType": "channel"
+          },
+          {
+            "aimId": "111111111@chat.agent",
+            "displayId": "111111111@chat.agent",
+            "friendly": "testtest",
+            "state": "online",
+            "userType": "chat",
+            "chatType": "channel"
+          },
+          {
+            "aimId": "111111111@chat.agent",
+            "displayId": "111111111@chat.agent",
+            "friendly": "testtesttest",
+            "state": "online",
+            "userType": "chat",
+            "chatType": "channel"
+          },
+          {
+            "aimId": "111111111@chat.agent",
+            "displayId": "111111111@chat.agent",
+            "friendly": "testtesttesttest",
+            "state": "online",
+            "userType": "chat",
+            "chatType": "channel"
+          },
+          {
+            "aimId": "111111111@chat.agent",
+            "displayId": "111111111@chat.agent",
+            "friendly": "testgroup",
+            "state": "online",
+            "userType": "chat",
+            "chatType": "group"
+          }
+        ]
+      },
+      {
+        "name": "Temporarily",
+        "id": 2,
+        "buddies": [
+          {
+            "aimId": "111111111",
+            "displayId": "111111111",
+            "friendly": "Test",
+            "state": "offline",
+            "userType": "icq",
+            "autoAddition": "autoAdded",
+            "lastseen": 1594235411
+          },
+          {
+            "nick": "Ttest",
+            "aimId": "111111111",
+            "displayId": "111111111",
+            "friendly": "test",
+            "state": "online",
+            "userType": "icq"
+          }
+        ]
+      },
+      {
+        "name": "Phone Contacts",
+        "id": 3,
+        "buddies": [
+          {
+            "nick": "111111111",
+            "aimId": "111111111",
+            "displayId": "111111111",
+            "friendly": "Test",
+            "state": "offline",
+            "userType": "icq",
+            "lastseen": 111111111,
+            "abContactName": "Test",
+            "abPhoneNumber": "+11111111111",
+            "abPhones": [
+              {
+                "number": "+11111111111",
+                "rawNumber": "+11111111111",
+                "type": "mobile"
+              }
+            ]
+          },
+          {
+            "aimId": "111111111",
+            "displayId": "111111111",
+            "friendly": "Other test",
+            "state": "offline",
+            "userType": "icq",
+            "lastseen": 111111111,
+            "abContactName": "Other test",
+            "abPhoneNumber": "+11111111111",
+            "abPhones": [
+              {
+                "number": "+11111111111",
+                "rawNumber": "+11111111111",
+                "type": "mobile"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "seqNum": 12215
+}
+```
+</p>
+
 # histDlgState Events
 
 ## Group Message
